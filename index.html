@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>For Someone Special ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="love.mp3">
+    </audio>
+
+    <div class="hearts"></div>
+
+    <section class="hero">
+
+        <h1 class="title">Hey ❤️</h1>
+        <p class="subtitle">I made something just for you...</p>
+
+        <p class="scroll">Scroll down ⬇</p>
+
+        <button class="music-btn" onclick="playMusic()">🎵 Play Music</button>
+
+    </section>
+
+
+    <section class="letter-section">
+
+        <h2>💌 Click The Letter</h2>
+
+        <div class="envelope" onclick="openLetter()">
+
+            <div class="flap"></div>
+
+            <div class="letter">
+                <p id="loveLetter"></p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="panda-section">
+
+        <img class="panda" src="https://media.tenor.com/_1xqhO5RzVYAAAAi/i-miss-you-bear-milk-and-mocha.gif">
+
+        <h2>I Miss You 🥺</h2>
+
+        <p>मला माहिती आहे मी कधी कधी त्रास देतो... पण खरंच <br> तूच माझं जग आहेस. Please forgive me 😔💖<br><b>तुझं हसू
+                परत
+                पाहण्यासाठी मी काहीही करायला तयार आहे.</b></p>
+
+    </section>
+
+
+    <section class="drag-section">
+
+        <h2>Click the Heart ❤️</h2>
+
+        <div id="dragHeart">❤️</div>
+
+        <p id="dragMessage">Click the heart to see messages</p>
+
+    </section>
+
+
+    <section class="final">
+
+        <h2>One Last Thing</h2>
+
+        <button class="surprise" onclick="heartExplosion()">
+            Click For Surprise ❤️
+        </button>
+
+        <h1 id="loveText"></h1>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
